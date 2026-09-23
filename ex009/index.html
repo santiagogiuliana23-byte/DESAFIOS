@@ -7,16 +7,29 @@
 </head>
 <body>
     <ul>
-       <li> Lavar roupa</li> <button>Remover</button>
-       <li> Arrumar a casa</li> <button>Remover</button>
-       <li> Estudar</li>  <button>Remover</button>
+       <li> Lavar roupa
+        <button>Remover</button>
+       </li> 
+       <li> Arrumar a casa
+         <button>Remover</button>
+       </li>
+       <li> Estudar
+        <button>Remover</button>
+       </li>  
     </ul>
 
   <script>
-    let botoes = document.querySelector('button')
-    botoes.addEventListener('remover', function(e){
-     e.target.removeChild = ('li')
+    let lista = document.querySelectorAll('ul li button')
+    for (let i = 0;i< lista.length;i++)
+
+    lista[i].addEventListener('click', function(){
+      lista[i].parentNode.remove()
     })
+
+    console.log(lista)
+     
+     
+  
 
   </script>
 
