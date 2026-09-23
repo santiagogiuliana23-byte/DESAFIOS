@@ -3,13 +3,39 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Desafio 8</title>
+    <style>
+      h1:hover{
+        background-color: pink;
+        cursor: pointer;
+      }
+      
+    </style>
 </head>
 <body>
-    <div class = "card1">
-        <div class = "titulo1">
+ <div class="bloco1">
+        <h1 id="pai">Pai</h1>
+        <p id="filho">Filho</p>
+
+        <div id="bloco">
+            <h1 id="pai">Pai</h1>
+            <p id="filho">Filho</p>
         </div>
+        <div id="bloco">
+            <h1 id="pai">Pai</h1>
+            <p id="filho">Filho</p>
+        </div>
+
     </div>
-    
+
+    <script>
+        let pai1 = document.querySelector(".bloco1")
+        for (i = 0; i <= 3; i++)
+            pai1.addEventListener("click", function (e) {
+                e.target.nextElementSibling.style.display = "none";
+
+            })
+    </script>
 </body>
+
 </html>

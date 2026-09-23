@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <ul>
+       <li> Lavar roupa</li> <button>Remover</button>
+       <li> Arrumar a casa</li> <button>Remover</button>
+       <li> Estudar</li>  <button>Remover</button>
+    </ul>
+
+  <script>
+    let botoes = document.querySelector('button')
+    botoes.addEventListener('remover', function(e){
+     e.target.removeChild = ('li')
+    })
+
+  </script>
+
+   
+   
+</body>
+</html>
